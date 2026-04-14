@@ -3,10 +3,21 @@ novo:
     workplace: "Novo Nordisk"
     year: "Oct 2025 --"
     department: "R&D Real-World Data Strategy & Enablement"
+    details:
+      - Oversight and data privacy
+      - Assisting users during migration of large datasets from AWS to Azure Databricks
+      - Development of AI tools for discovery of previous deliverables to reduce duplicate work
+      - Azure DevOps super user, helping leadership team with portfolio management and informed decision-making
+      - Back-end support for Power Platform solutions, including no-code metadata discovery tools and batch updates
+        to Azure DevOps work items
   - title: "Data Scientist"
     workplace: "Novo Nordisk"
     year: "Feb 2024 -- Oct 2025"
     department: "Real-World Science -- Rare Disease & AT"
+    details:
+      - Insights into patient populations for due diligence processes
+      - Code review of R scripts for regulatory submission
+      - Development of internal R package for streamlining AWS STS-based authentication flow
 ssi:
   - title: "Data Scientist"
     workplace: "Statens Serum Institut"
